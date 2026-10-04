@@ -1,7 +1,7 @@
 # ppe-detection-computer-vision
 An AI-powered PPE (Personal Protective Equipment) detection and safety compliance system that compares YOLOv8 and Faster R-CNN models, featuring a smart partial-body detection logic and an interactive Streamlit UI
 
-# 👷‍♂️ Akıllı İSG Denetim Sistemi (PPE Detection)
+# Akıllı İSG Denetim Sistemi (PPE Detection)
 
 ![YOLOv8](https://img.shields.io/badge/YOLOv8-medium-blue)
 ![Faster R-CNN](https://img.shields.io/badge/Faster_R--CNN-ResNet50-orange)
@@ -14,7 +14,7 @@ Proje kapsamında **YOLOv8m** ve **Faster R-CNN** modelleri aynı veri seti üze
 
 ---
 
-## ✨ Öne Çıkan Özellikler
+##  Öne Çıkan Özellikler
 
 *   **Çift Model Karşılaştırması:** YOLOv8m (tek aşamalı, hızlı) ve Faster R-CNN (iki aşamalı, detaycı) modellerinin uçtan uca entegrasyonu.
 *   **Akıllı Eşleştirme Algoritması:** Geleneksel nesne tespitinin ötesinde, IoU (Kesişim Alanı) mantığı kullanarak hangi baretin/yeleğin hangi çalışana ait olduğunu bulma yeteneği.
@@ -24,7 +24,7 @@ Proje kapsamında **YOLOv8m** ve **Faster R-CNN** modelleri aynı veri seti üze
 
 ---
 
-## 🏗️ Kullanılan Teknolojiler
+##  Kullanılan Teknolojiler
 
 *   **Derin Öğrenme / Modeller:** PyTorch, Ultralytics YOLO, TorchVision
 *   **Görüntü İşleme:** OpenCV, NumPy
@@ -33,7 +33,7 @@ Proje kapsamında **YOLOv8m** ve **Faster R-CNN** modelleri aynı veri seti üze
 
 ---
 
-## ⚙️ Kurulum ve Çalıştırma
+##  Kurulum ve Çalıştırma
 
 Projeyi yerel makinenizde çalıştırmak için aşağıdaki adımları izleyebilirsiniz.
 
@@ -74,7 +74,7 @@ Komut çalıştıktan sonra tarayıcınızda otomatik olarak `http://localhost:8
 
 ---
 
-## 📊 Performans Karşılaştırması
+## Performans Karşılaştırması
 
 Test veri seti üzerindeki sonuçlara göre modellerin karşılaştırması:
 
@@ -88,7 +88,7 @@ Test veri seti üzerindeki sonuçlara göre modellerin karşılaştırması:
 
 ---
 
-## 📁 Proje Klasör Yapısı
+## Proje Klasör Yapısı
 ppe-detection/
 ├── app.py                         # Streamlit web arayüzü dosyası
 ├── train_yolo.py                  # YOLOv8m eğitim scripti
